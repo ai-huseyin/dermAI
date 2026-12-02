@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.env*.local
+
+# Android build outputs
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/capacitor-cordova-android-plugins/build/
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/android/.idea/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
